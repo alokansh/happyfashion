@@ -6,7 +6,7 @@ Handcrafted leather bags e-commerce site.
 - **Next.js 15** (static export with `output: "export"`)
 - **Tailwind CSS 3** (pure CSS, no PostCSS/Tailwind 4 conflicts)
 - **Supabase** (backend: products, orders, admin auth)
-- **Razorpay** (online payments, test mode)
+- **Razorpay** (online payments, test mode for now)
 - **Cloudflare Pages** (hosting, static export)
 
 ## Build & Deploy
